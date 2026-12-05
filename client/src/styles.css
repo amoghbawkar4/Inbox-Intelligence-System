@@ -1,0 +1,153 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Inter:wght@600;700;800&display=swap");
+
+:root {
+  --primary: #4f46e5;
+  --primary-light: #818cf8;
+  --primary-pale: #e0e7ff;
+  --urgent: #ef4444;
+  --read-later: #3b82f6;
+  --ignore: #6b7280;
+  --radius: 12px;
+  --radius-sm: 8px;
+  --surface: rgba(255, 255, 255, 0.78);
+  --surface-solid: #ffffff;
+  --page: #f8f7ff;
+  --border: #e8e5ff;
+  --text: #1e1b4b;
+  --muted: #9ca3af;
+  --soft-text: #5d5a88;
+  --glow-one: rgba(129, 140, 248, 0.32);
+  --glow-two: rgba(59, 130, 246, 0.22);
+  --shadow: 0 22px 65px rgba(79, 70, 229, 0.16);
+  --shadow-strong: 0 30px 85px rgba(79, 70, 229, 0.24);
+  --toast-error: #7f1d1d;
+  color: var(--text);
+  background: var(--page);
+  font-family:
+    "DM Sans", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  transition:
+    background-color 0.55s ease,
+    color 0.55s ease;
+}
+
+:root[data-theme="dark"] {
+  --surface: rgba(15, 18, 38, 0.76);
+  --surface-solid: #101225;
+  --page: #070817;
+  --border: #28264f;
+  --text: #f7f4ff;
+  --muted: #a7a3bd;
+  --soft-text: #c2bee0;
+  --primary-pale: rgba(129, 140, 248, 0.18);
+  --glow-one: rgba(79, 70, 229, 0.35);
+  --glow-two: rgba(59, 130, 246, 0.28);
+  --shadow: 0 26px 75px rgba(0, 0, 0, 0.34);
+  --shadow-strong: 0 34px 95px rgba(79, 70, 229, 0.3);
+  --toast-error: #fecaca;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+  background: var(--page);
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+
+    linear-gradient(180deg, var(--page) 0%, #ffffff 170%);
+  color: var(--text);
+  transition:
+    background 0.55s ease,
+    color 0.55s ease;
+}
+
+:root[data-theme="dark"] body {
+  background:
+    linear-gradient(180deg, #070817 0%, #0c1024 100%);
+}
+
+button,
+a {
+  font: inherit;
+  letter-spacing: 0;
+}
+
+button {
+  border: 0;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: wait;
+  opacity: 0.68;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid rgba(129, 140, 248, 0.42);
+  outline-offset: 3px;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+h1,
+h2,
+h3,
+p,
+span,
+button,
+a {
+  overflow-wrap: anywhere;
+}
+
+h1,
+h2,
+h3,
+.brand,
+.stat-number {
+  font-family: "Inter", "DM Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+.loading {
+  align-items: center;
+  color: var(--text);
+  display: flex;
+  font-family: "Inter", "DM Sans", sans-serif;
+  font-size: 1.4rem;
+  font-weight: 800;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 24px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.001ms !important;
+  }
+}
